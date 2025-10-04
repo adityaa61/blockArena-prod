@@ -1,0 +1,84 @@
+Build me a full-stack Web3 project called **ChainBattles**, an on-chain NFT card game where every action (mint, battle, trade, quest) is recorded on the blockchain.
+
+✨ Core Idea:
+- Players own NFT cards (ERC-721).
+- Cards have metadata: attack, defense, rarity, XP, level.
+- Players can mint, battle, trade, complete quests, and earn rewards.
+- All interactions are on-chain for transparency and fairness.
+
+⚙️ Tech Stack:
+- Smart Contracts: Solidity (ERC-721 for NFTs, battle logic, marketplace with auctions, quest system).
+- Blockchain: Polygon Mumbai or Ethereum Sepolia testnet.
+- Storage: IPFS for NFT images and metadata.
+- Frontend: React + Next.js + TailwindCSS (cyberpunk/gaming theme with animations).
+- Web3 Integration: Ethers.js + MetaMask wallet.
+- Deployment: Should work on Replit or Vercel with easy setup.
+
+🎮 Features / Pages:
+1. **Landing Page**
+   - Hero section with neon cyberpunk theme.
+   - “Connect Wallet” button (MetaMask).
+   - Show contract addresses + network info.
+
+2. **Mint NFT Page**
+   - Button to mint a new card with random stats (attack, defense, rarity).
+   - NFT image + metadata stored on IPFS.
+   - Success shows animated card reveal + transaction hash.
+
+3. **Inventory Page**
+   - Grid of owned NFTs with flip animation (front: image, back: stats).
+   - Drag-and-drop card selection for battles or listing in marketplace.
+
+4. **Battle Arena (Turn-Based)**
+   - Player selects a card to battle.
+   - Opponent can be another player’s card or AI card.
+   - Multi-turn system: player chooses Attack or Defend for 2–3 turns.
+   - Smart contract updates state each turn.
+   - Animate battles with health bars, glowing effects, and victory animation.
+   - Record results + XP rewards on-chain.
+
+5. **Marketplace**
+   - Players can list NFTs for fixed price or auction.
+   - Auctions have countdown + live bid updates.
+   - Show “Hot NFTs” and “Recently Sold” sections.
+   - Transactions are verifiable on-chain.
+
+6. **Quests & Rewards**
+   - Daily/weekly challenges like “Win 3 battles” or “List 1 NFT”.
+   - Rewards = tokens or bonus NFT.
+   - Quests tracked and validated on-chain.
+
+7. **Player Profile**
+   - Show wallet address, stats (wins, losses, XP).
+   - Leaderboard with top 10 players.
+   - On-chain reputation system.
+
+🎨 UI/UX:
+- Cyberpunk theme with neon/glow effects.
+- Framer-motion animations for card flips, battle effects, and UI transitions.
+- Health bars, drag-and-drop cards, and battle animations for interactivity.
+- Mobile responsive.
+
+📑 Game Rules (on-chain):
+- Each card has:
+  - Attack: 1–100
+  - Defense: 1–100
+  - Rarity: Common, Rare, Legendary
+  - XP/Level: grows after battles
+- Battle formula:
+  Score = Attack – Opponent Defense + Random(0–20)
+  Higher score wins.
+- Winner gains XP + rewards (tokens).
+
+📌 Requirements:
+- Show transaction hash for every action (mint, battle, trade, quest).
+- Clear folder structure:
+  - `/contracts` → Solidity contracts
+  - `/frontend` → Next.js frontend
+  - `/utils` → Web3 helpers
+  - `/data` → sample metadata/images
+- README with steps to run and test on Polygon Mumbai or Sepolia.
+- Demo must highlight transparency, ownership, and fairness of blockchain.
+
+🚀 Goal:
+Deliver a **fun, interactive, hackathon-ready prototype** that looks like a game, plays like a game, and proves blockchain-powered fairness and ownership.
